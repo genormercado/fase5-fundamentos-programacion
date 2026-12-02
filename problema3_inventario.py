@@ -1,9 +1,7 @@
 # ==============================================================================
 # Universidad Nacional Abierta y a Distancia (UNAD)
-# Estudiante: Genor Danoy Mercado Rangel
-# Grupo: [Escribe aquí tu número de grupo]
+# Estudiante: Genor Danoy Mercado Rangel]
 # Programa: Ingeniería de Sistemas
-# Centro: [Escribe aquí tu CEAD]
 # Curso: Fundamentos de Programación (213022)
 # Fase 5 - Evaluación Final POA - Problema 3: Control de Inventario
 # ==============================================================================
